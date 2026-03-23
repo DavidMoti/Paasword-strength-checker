@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Password Checker</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <h2>Password strength checker</h2>
+    <div class="container">
+    <form id="password-form" novalidate>
+
+  <label for="password">Create Password</label>
+  <div class="input-wrapper">
+  <input 
+    name="password"
+    type="password" 
+    id="password"
+    placeholder="Enter a strong password"
+    autocomplete="off"
+    aria-describedby="strength-text rules"
+    required
+  >
+  <button type="button" id="toggle-password">👁</button>
+    </div>
+
+  <div id="strength-text" aria-live="polite">Strength:</div>
+
+  <div class="progress-container" aria-hidden="true">
+    <div id="strength-bar"></div>
+  </div>
+
+  <ul id="rules">
+    <li id="length">At least 8 characters</li>
+    <li id="uppercase">Contains uppercase letter</li>
+    <li id="lowercase">Contains lowercase letter</li>
+    <li id="number">Contains number</li>
+    <li id="special">Contains special character</li>
+  </ul>
+
+</form>
+    </div>
+
+    <script src="script.js"></script>
+    
+</body>
+</html>
